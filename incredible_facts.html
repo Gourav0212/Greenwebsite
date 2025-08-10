@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Incredible Environmental Facts</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <a class="navbar-brand" href="#">Green Facts</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="#facts">Incredible Facts</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Jumbotron for Incredible Facts -->
+  <div class="jumbotron jumbotron-fluid bg-success text-white text-center py-5" data-aos="zoom-in">
+    <div class="container">
+      <h1 class="display-4">Incredible Environmental Facts</h1>
+      <p class="lead">Discover shocking and inspiring facts about the environment that can change the world!</p>
+      <a href="#facts" class="btn btn-light btn-lg">Start Exploring</a>
+    </div>
+  </div>
+
+  <!-- Facts Section -->
+  <div class="container mt-5" id="facts">
+    <h2 class="text-center mb-4">Amazing Green Facts</h2>
+    
+    <div class="row">
+      <!-- Fact Card 1 -->
+      <div class="col-md-4">
+        <div class="card mb-4 shadow-sm" data-aos="fade-up">
+          <img src="./carbon foot.webp" class="card-img-top" alt="Carbon Footprint">
+          <div class="card-body">
+            <h5 class="card-title">What Is Your Carbon Footprint?</h5>
+            <p class="card-text">The average person generates nearly 4 tons of CO2 annually. How much do you contribute?</p>
+            <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#fact1">Learn More</button>
+            <div id="fact1" class="collapse">
+              <p>Reducing your carbon footprint involves actions like using public transport, reducing energy consumption, and adopting renewable energy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Fact Card 2 -->
+      <div class="col-md-4">
+        <div class="card mb-4 shadow-sm" data-aos="fade-up">
+          <img src="./plasticsilentkiller.webp" class="card-img-top" alt="Plastic Pollution">
+          <div class="card-body">
+            <h5 class="card-title">Plastic: The Silent Killer</h5>
+            <p class="card-text">8 million tons of plastic enter the ocean every year. Can we stop this?</p>
+            <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#fact2">Learn More</button>
+            <div id="fact2" class="collapse">
+              <p>Reducing plastic use and recycling can help alleviate this growing environmental crisis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Fact Card 3 -->
+      <div class="col-md-4">
+        <div class="card mb-4 shadow-sm" data-aos="fade-up">
+          <img src="./solar energy.webp" class="card-img-top" alt="Solar Energy">
+          <div class="card-body">
+            <h5 class="card-title">Solar Energy: The Future</h5>
+            <p class="card-text">Solar energy is the fastest-growing renewable energy source worldwide!</p>
+            <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#fact3">Learn More</button>
+            <div id="fact3" class="collapse">
+              <p>Solar panels are becoming cheaper and more efficient, making them an essential part of our sustainable future.</p>
+            </div> 
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal for more detailed facts -->
+    <div class="modal fade" id="factModal" tabindex="-1" aria-labelledby="factModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="factModalLabel">Learn More About Plastic Pollution</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>Plastic pollution is one of the biggest challenges we face today. It harms wildlife, pollutes oceans, and takes hundreds of years to break down.</p>
+            <p>Simple actions like refusing single-use plastics and supporting recycling initiatives can make a difference.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <h4><center>I BET YOU NEVER KNEW THIS!!</center></h4>
+
+    <br>
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Environmental Impact Facts</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <style>
+    .fact-block {
+      background-color: #f8f9fa;
+      margin: 15px 0;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .fact-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #2d2d2d;
+    }
+    .fact-description {
+      font-size: 1rem;
+      color: #555;
+    }
+    .fact-image {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  </nav>
+
+
+    <!-- Solar Power on Your Roof -->
+    <div class="fact-block" data-aos="fade-up">
+      <h3 class="fact-title">Solar Power on Your Roof</h3>
+      <img src="./solar1.webp" class="fact-image" alt="Solar Power">
+      <p class="fact-description">The average rooftop solar panel system can offset up to 100 tons of CO2 emissions over the course of its lifetime — equivalent to planting over 2,500 trees!</p>
+    </div>
+
+    <!-- Plant-Based Diet -->
+    <div class="fact-block" data-aos="fade-up">
+      <h3 class="fact-title">The Power of a Plant-Based Diet</h3>
+      <img src="./vege1.webp" class="fact-image" alt="Plant-Based Diet">
+      <p class="fact-description">A plant-based diet is one of the most powerful ways to reduce environmental impact. Growing vegetables requires fewer resources and produces fewer greenhouse gases compared to raising animals for meat.</p>
+    </div>
+
+    <!-- Recycling Paper -->
+    <div class="fact-block" data-aos="fade-up">
+      <h3 class="fact-title">Recycling Paper</h3>
+      <img src="./recyc.webp" class="fact-image" alt="Recycling Paper">
+      <p class="fact-description">Each year, the average person uses around 700 pounds of paper. By switching to digital documents and recycling paper, we can significantly reduce the deforestation caused by paper production.</p>
+    </div>
+
+    <!-- The Power of Recycling -->
+    <div class="fact-block" data-aos="fade-up">
+      <h3 class="fact-title">The Power of Recycling</h3>
+      <img src="./alu.webp" class="fact-image" alt="Recycling Aluminum Can">
+      <p class="fact-description">Recycling one aluminum can saves enough energy to power a TV for 3 hours!</p>
+    </div>
+
+    <!-- Refusing Plastic Bags -->
+    <div class="fact-block" data-aos="fade-up">
+      <h3 class="fact-title">Refuse a Plastic Bag</h3>
+      <img src="./plasticsilentkiller.webp" class="fact-image" alt="Refuse Plastic Bag">
+      <p class="fact-description">Every time you refuse a plastic bag, you’re helping prevent the accumulation of waste that will take up to 1,000 years to decompose.</p>
+    </div>
+
+    <!-- Planting One Tree -->
+    <div class="fact-block" data-aos="fade-up">
+      <h3 class="fact-title">Plant One Tree a Year</h3>
+      <img src="./plant.webp" class="fact-image" alt="Planting One Tree">
+      <p class="fact-description">Planting just one tree a year can absorb 1 ton of carbon dioxide and improve air quality, benefiting the environment for generations.</p>
+    </div>
+
+  </div>
+  <style>.fact-block {
+    border-radius: 10px; /* You can adjust the border radius */
+    background-color: beige;
+    display: flex; /* Flexbox to align items side by side */
+    align-items: center; /* Vertically center the items */
+    margin: 10px 0; /* Add space between fact blocks */
+    padding: 20px; /* Add padding for some spacing around content */
+  }
+  
+  .fact-image {
+    width: 100%; /* Make the image responsive */
+    max-width: 400px; /* Limit the width to 400px */
+    margin-right: 20px; /* Space between image and text */
+  }
+  
+  .fact-title {
+    font-size: 1.5rem; /* You can adjust the size */
+    font-weight: bold;
+  }
+  
+  .fact-description {
+    font-size: 1.3rem; /* Adjust the font size for description */
+  }
+  
+  /* Optional: for smaller screen sizes */
+  @media (max-width: 768px) {
+    .fact-block {
+      flex-direction: column; /* Stack the image and text vertically on smaller screens */
+      text-align: center; /* Center text on smaller screens */
+    }
+  
+    .fact-image {
+      max-width: 100%; /* Make the image responsive on smaller screens */
+      margin-right: 0; /* Remove the right margin */
+      margin-bottom: 10px; /* Add space between image and title */
+    }
+  }
+  </style>
+</body>
+
+
+</html>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p>&copy; 2024 Green Facts. All Rights Reserved. Made from scratch with Love By Gourav</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+<style>/* Smooth background color change on scroll */
+    .navbar {
+      transition: background-color 0.3s ease;
+    }
+    
+    .navbar.scrolled {
+      background-color: #006400; /* Dark green */
+    }
+    
+    /* Smooth transition for navbar links */
+    .navbar-nav .nav-link {
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+    
+    .navbar-nav .nav-link:hover {
+      color: #f1c40f; /* Yellow on hover */
+      transform: scale(1.1);
+    }
+    
+    /* Smooth collapse transition */
+    .navbar-collapse {
+      transition: max-height 21s ease-in-out;
+    }
+    
+    .navbar-collapse.collapsing {
+      max-height: 0;
+    }
+    
+    .navbar-collapse.show {
+      max-height: 500px; /* Adjust based on your content */
+    }
+    </style>
+
+
+
+
+
+
+</body>
+</html>
+

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>✨ Green Quiz with Answers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Ubuntu', sans-serif;
+      background: linear-gradient(to bottom right, #d4fc79, #96e6a1);
+      padding-bottom: 100px;
+    }
+    .header {
+      background-color: #2e7d32;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    .container {
+      margin-top: 40px;
+      max-width: 850px;
+    }
+    .question-block {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    .btn-submit {
+      background-color: #2e7d32;
+      color: white;
+      font-size: 18px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      width: 100%;
+      margin: 30px 0;
+    }
+    .result {
+      display: none;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    .result h3 {
+      color: #2e7d32;
+    }
+    .answer-feedback {
+      margin-top: 20px;
+    }
+    .answer-feedback p {
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+    .correct {
+      color: green;
+    }
+    .incorrect {
+      color: red;
+    }
+    .footer {
+      text-align: center;
+      background-color: #1b5e20;
+      color: white;
+      padding: 15px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🌿 Green Quiz</h1>
+    <p>Test your knowledge and learn more about our planet!</p>
+  </div>
+
+  <div class="container" id="quizContent">
+    <!-- Questions generated similarly to before -->
+    <div class="question-block">
+      <h5>1. What is the largest source of air pollution in the world?</h5>
+      <label><input type="radio" name="q1" value="A"> A. Transportation</label>
+      <label><input type="radio" name="q1" value="B"> B. Industrial emissions</label>
+      <label><input type="radio" name="q1" value="C"> C. Agricultural practices</label>
+    </div>
+    <!-- More questions follow -->
+    <!-- ... You can insert all 10 similarly -->
+
+    <button class="btn-submit" id="submitBtn">Submit Quiz</button>
+  </div>
+
+  <div class="container result" id="resultSection">
+    <h3>✅ Quiz Completed!</h3>
+    <p id="correctAnswers">Correct Answers: 0</p>
+    <div class="answer-feedback" id="feedbackSection"></div>
+  </div>
+
+  <div class="footer">© 2025 Green Earth Initiative</div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    const answers = {
+      q1: { correct: "B", explanation: "Industrial emissions are the largest contributor to global air pollution due to factories and power plants." },
+      q2: { correct: "A", explanation: "Only about 1% of Earth's water is accessible and safe for human use." },
+      q3: { correct: "C", explanation: "Plastics can take over 500 years to fully decompose." },
+      q4: { correct: "B", explanation: "Aluminum is highly recyclable and commonly reused globally." },
+      q5: { correct: "B", explanation: "Coal is a fossil fuel and is not renewable." },
+      q6: { correct: "A", explanation: "Recycling aluminum saves up to 95% of the energy required to make new aluminum." },
+      q7: { correct: "B", explanation: "Agriculture, especially for cattle grazing and soy, is the top cause of deforestation." },
+      q8: { correct: "A", explanation: "Carbon dioxide has the most overall impact due to quantity released." },
+      q9: { correct: "A", explanation: "Turning off unused appliances is one of the best ways to reduce home energy consumption." },
+      q10: { correct: "B", explanation: "Greenwashing is a marketing tactic to falsely portray products as eco-friendly." }
+    };
+
+    $("#submitBtn").on("click", function () {
+      let score = 0;
+      let feedbackHTML = "";
+
+      for (let i = 1; i <= 10; i++) {
+        const userAnswer = $(`input[name='q${i}']:checked`).val();
+        const correct = answers[`q${i}`].correct;
+        const explanation = answers[`q${i}`].explanation;
+
+        if (userAnswer === correct) {
+          score++;
+          feedbackHTML += `<p class='correct'>✅ Q${i}: Correct! (${correct})<br><small>${explanation}</small></p>`;
+        } else {
+          feedbackHTML += `<p class='incorrect'>❌ Q${i}: You answered: ${userAnswer || "Not answered"}. Correct is: ${correct}.<br><small>${explanation}</small></p>`;
+        }
+      }
+
+      $("#quizContent").hide();
+      $("#submitBtn").hide();
+      $("#resultSection").fadeIn();
+      $("#correctAnswers").text("Correct Answers: " + score);
+      $("#feedbackSection").html(feedbackHTML);
+    });
+  </script>
+</body>
+</html>

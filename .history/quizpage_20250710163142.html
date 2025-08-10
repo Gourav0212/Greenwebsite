@@ -1,0 +1,261 @@
+<!-- <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Quiz</title> -->
+
+  Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            margin-top: 50px;
+        }
+        .header {
+            text-align: center;
+            background-color: #28a745;
+            color: white;
+            padding: 20px 0;
+        }
+        .question-block {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .btn-submit {
+            background-color: #28a745;
+            color: white;
+            font-size: 16px;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            width: 100%;
+        }
+        .btn-submit:hover {
+            background-color: #218838;
+        }
+        .footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        .result {
+            display: none;
+            text-align: center;
+            background-color: #f8f9fa;
+            padding: 30px;
+            border-radius: 8px;
+        }
+        .question-block label {
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Green Quiz</h1>
+            <p>Test your knowledge about the environment!</p>
+        </div>
+
+        <!-- Quiz Content -->
+        <div id="quizContent">
+            <!-- Question 1 -->
+            <div class="question-block">
+                <h5>1. What is the largest source of air pollution in the world?</h5>
+                <div>
+                    <input type="radio" id="q1a1" name="q1" value="A">
+                    <label for="q1a1">A. Transportation</label><br>
+                    <input type="radio" id="q1a2" name="q1" value="B">
+                    <label for="q1a2">B. Industrial emissions</label><br>
+                    <input type="radio" id="q1a3" name="q1" value="C">
+                    <label for="q1a3">C. Agricultural practices</label><br>
+                </div>
+            </div>
+            
+            <!-- Question 2 -->
+            <div class="question-block">
+                <h5>2. What percentage of the Earth's water is available for human use?</h5>
+                <div>
+                    <input type="radio" id="q2a1" name="q2" value="A">
+                    <label for="q2a1">A. 1%</label><br>
+                    <input type="radio" id="q2a2" name="q2" value="B">
+                    <label for="q2a2">B. 5%</label><br>
+                    <input type="radio" id="q2a3" name="q2" value="C">
+                    <label for="q2a3">C. 20%</label><br>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="question-block">
+                <h5>3. How long does it take for plastic to decompose?</h5>
+                <div>
+                    <input type="radio" id="q3a1" name="q3" value="A">
+                    <label for="q3a1">A. 20 years</label><br>
+                    <input type="radio" id="q3a2" name="q3" value="B">
+                    <label for="q3a2">B. 100 years</label><br>
+                    <input type="radio" id="q3a3" name="q3" value="C">
+                    <label for="q3a3">C. 500 years</label><br>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="question-block">
+                <h5>4. What is the most commonly recycled material?</h5>
+                <div>
+                    <input type="radio" id="q4a1" name="q4" value="A">
+                    <label for="q4a1">A. Paper</label><br>
+                    <input type="radio" id="q4a2" name="q4" value="B">
+                    <label for="q4a2">B. Aluminum</label><br>
+                    <input type="radio" id="q4a3" name="q4" value="C">
+                    <label for="q4a3">C. Glass</label><br>
+                </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="question-block">
+                <h5>5. Which of the following is not a renewable resource?</h5>
+                <div>
+                    <input type="radio" id="q5a1" name="q5" value="A">
+                    <label for="q5a1">A. Solar energy</label><br>
+                    <input type="radio" id="q5a2" name="q5" value="B">
+                    <label for="q5a2">B. Coal</label><br>
+                    <input type="radio" id="q5a3" name="q5" value="C">
+                    <label for="q5a3">C. Wind energy</label><br>
+                </div>
+            </div>
+
+            <!-- Question 6 -->
+            <div class="question-block">
+                <h5>6. How much energy can be saved by recycling aluminum?</h5>
+                <div>
+                    <input type="radio" id="q6a1" name="q6" value="A">
+                    <label for="q6a1">A. 95%</label><br>
+                    <input type="radio" id="q6a2" name="q6" value="B">
+                    <label for="q6a2">B. 75%</label><br>
+                    <input type="radio" id="q6a3" name="q6" value="C">
+                    <label for="q6a3">C. 50%</label><br>
+                </div>
+            </div>
+
+            <!-- Question 7 -->
+            <div class="question-block">
+                <h5>7. What is the biggest contributor to global deforestation?</h5>
+                <div>
+                    <input type="radio" id="q7a1" name="q7" value="A">
+                    <label for="q7a1">A. Logging</label><br>
+                    <input type="radio" id="q7a2" name="q7" value="B">
+                    <label for="q7a2">B. Agriculture</label><br>
+                    <input type="radio" id="q7a3" name="q7" value="C">
+                    <label for="q7a3">C. Urbanization</label><br>
+                </div>
+            </div>
+
+            <!-- Question 8 -->
+            <div class="question-block">
+                <h5>8. Which of these gases contributes most to global warming?</h5>
+                <div>
+                    <input type="radio" id="q8a1" name="q8" value="A">
+                    <label for="q8a1">A. Carbon dioxide</label><br>
+                    <input type="radio" id="q8a2" name="q8" value="B">
+                    <label for="q8a2">B. Methane</label><br>
+                    <input type="radio" id="q8a3" name="q8" value="C">
+                    <label for="q8a3">C. Nitrous oxide</label><br>
+                </div>
+            </div>
+
+            <!-- Question 9 -->
+            <div class="question-block">
+                <h5>9. What is the best way to reduce energy consumption at home?</h5>
+                <div>
+                    <input type="radio" id="q9a1" name="q9" value="A">
+                    <label for="q9a1">A. Turn off appliances when not in use</label><br>
+                    <input type="radio" id="q9a2" name="q9" value="B">
+                    <label for="q9a2">B. Use more electrical appliances</label><br>
+                    <input type="radio" id="q9a3" name="q9" value="C">
+                    <label for="q9a3">C. Increase air conditioning use</label><br>
+                </div>
+            </div>
+
+            <!-- Question 10 -->
+            <div class="question-block">
+                <h5>10. What is the purpose of greenwashing?</h5>
+                <div>
+                    <input type="radio" id="q10a1" name="q10" value="A">
+                    <label for="q10a1">A. To promote environmental sustainability</label><br>
+                    <input type="radio" id="q10a2" name="q10" value="B">
+                    <label for="q10a2">B. To deceive consumers into thinking a company is environmentally friendly</label><br>
+                    <input type="radio" id="q10a3" name="q10" value="C">
+                    <label for="q10a3">C. To reduce pollution in manufacturing processes</label><br>
+                </div>
+            </div>
+        </div>
+
+        <!-- Submit Button -->
+        <button class="btn-submit" id="submitBtn">Submit Quiz</button>
+
+        <!-- Result Section -->
+        <div class="result" id="resultSection">
+            <h3>Your Quiz Results</h3>
+            <p id="correctAnswers">Correct Answers: 0</p>
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS and jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Initialize score
+        let score = 0;
+
+        // Questions and answers mapping
+        const answers = {
+            q1: "B",
+            q2: "A",
+            q3: "C",
+            q4: "B",
+            q5: "B",
+            q6: "A",
+            q7: "B",
+            q8: "A",
+            q9: "A",
+            q10: "B"
+        };
+
+        // Check answers when submit button is clicked
+        $("#submitBtn").on("click", function() {
+            score = 0;
+            // Loop through each question and check the selected answer
+            for (let i = 1; i <= 10; i++) {
+                const selectedAnswer = $("input[name='q" + i + "']:checked").val();
+                if (selectedAnswer === answers["q" + i]) {
+                    score++;
+                }
+            }
+            // Show result
+            $("#quizContent").hide();
+            $("#submitBtn").hide();
+            $("#resultSection").show();
+            $("#correctAnswers").text("Correct Answers: " + score);
+        });
+    </script>
+</body>
+</html> 

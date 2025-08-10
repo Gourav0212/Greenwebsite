@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Earth Registration</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #a8e6cf, #dcedc1);
+      display: flex;
+      justify-content: center;
+      align-items: start;
+      min-height: 100vh;
+      padding: 30px 10px;
+    }
+
+    .form-container {
+      background-color: #ffffff;
+      padding: 40px 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0, 100, 0, 0.15);
+      width: 100%;
+      max-width: 700px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+
+    .subtext {
+      text-align: center;
+      color: #4caf50;
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #2e7d32;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      background-color: #fff;
+      color: #000;
+      transition: box-shadow 0.3s ease;
+      resize: vertical;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #66bb6a;
+      box-shadow: 0 0 10px rgba(102, 187, 106, 0.5);
+    }
+
+    .form-check {
+      display: flex;
+      align-items: center;
+      margin-top: 15px;
+    }
+
+    .form-check input {
+      margin-right: 10px;
+      accent-color: #2e7d32;
+    }
+
+    .form-check label {
+      color: #2e7d32;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 14px;
+      background-color: #2e7d32;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #1b5e20;
+    }
+
+    @media (max-width: 600px) {
+      .form-container {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <form>
+      <h2>Green Earth Signup</h2>
+      <div class="subtext">Your voice matters. Join the mission for a greener Earth. 🌿</div>
+
+      <div class="form-group">
+        <label for="firstName">First Name</label>
+        <input type="text" id="firstName" name="firstName" required />
+      </div>
+
+      <div class="form-group">
+        <label for="lastName">Last Name</label>
+        <input type="text" id="lastName" name="lastName" required />
+      </div>
+
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required />
+      </div>
+
+      <div class="form-group">
+        <label for="city">City</label>
+        <input type="text" id="city" name="city" required />
+      </div>
+
+      <div class="form-group">
+        <label for="state">State</label>
+        <select id="state" name="state" required>
+          <option value="" disabled selected>Choose your state</option>
+          <option>Andhra Pradesh</option>
+          <option>Delhi</option>
+          <option>Karnataka</option>
+          <option>Maharashtra</option>
+          <option>West Bengal</option>
+          <option>Tamil Nadu</option>
+          <option>Other...</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="zip">Zip Code</label>
+        <input type="text" id="zip" name="zip" required />
+      </div>
+
+      <div class="form-group">
+        <label for="envOpinion">
+          What do you think about environmental consciousness in your state?  
+          How can it be improved?
+        </label>
+        <textarea id="envOpinion" name="envOpinion" rows="4" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="contribution">How would you like to contribute to the Earth Mission?</label>
+        <textarea id="contribution" name="contribution" rows="3" required></textarea>
+      </div>
+
+      <div class="form-check">
+        <input type="checkbox" id="agree" name="agree" required />
+        <label for="agree">I agree to the terms and conditions</label>
+      </div>
+
+      <br />
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
